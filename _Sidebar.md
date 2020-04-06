@@ -1,2 +1,1 @@
-Sample Sidebar 1
-Sample Sidebar 2
+# [Home1] (This is the page)
